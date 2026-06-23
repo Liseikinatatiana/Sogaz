@@ -10,7 +10,7 @@ public class AbroadTest extends BaseTest{
         sogazPage.open();
         sogazPage.clickTravelBtn();
         travelPage.clickAbroadBtn();
-        abroadPage.clickTurkeyBtn();
+        abroadPage.clickCountry("ТУРЦИЯ");
         abroadPage.enterAge("40");
         abroadPage.clickCheckOutBtn();
         assertTrue(abroadPage.isContinueBtnDisplayed());

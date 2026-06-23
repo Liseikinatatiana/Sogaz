@@ -6,9 +6,7 @@ import org.openqa.selenium.WebDriver;
 public class AbroadPage extends BasePage {
 
     private final By title = By.xpath("//*[text()='за рубеж']");
-    private final By turkeyBtn = By.xpath("//button[text()='ТУРЦИЯ']");
-    private final By chinaBtn = By.xpath("//button[text()='КИТАЙ']");
-    private final By thailandBtn = By.xpath("//button[text()='ТАИЛАНД']");
+    private static final String COUNTRY_PATTERN = "//button[text()='%s']";
     private final By ageInput = By.cssSelector("[placeholder='Полных лет']");
     private final By checkOutBtn = By.xpath("//*[text()='Рассчитать']");
     private final By continueBtn = By.xpath("//*[text()='Продолжить']");
@@ -21,8 +19,9 @@ public class AbroadPage extends BasePage {
         return driver.findElement(title).getText();
     }
 
-    public void clickTurkeyBtn() {
-        driver.findElement(turkeyBtn).click();
+    public void clickCountry(String countryName) {
+        String xpath = String.format(COUNTRY_PATTERN,countryName);
+        driver.findElement(By.xpath(xpath)).click();
     }
 
     public void enterAge(String age) {
