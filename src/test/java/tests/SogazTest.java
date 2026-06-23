@@ -1,5 +1,6 @@
 package tests;
 
+import enums.PageTitle;
 import org.testng.annotations.Test;
 
 import static org.testng.AssertJUnit.assertEquals;
@@ -16,7 +17,6 @@ public class SogazTest extends BaseTest {
     public void CheckTravel(){
         sogazPage.open();
         sogazPage.clickTravelBtn();
-        assertEquals(travelPage.getTitle(), "Путешествие");
-
+        assertEquals(travelPage.getTitle(), PageTitle.TRAVEL.getDisplayName());
     }
 }
