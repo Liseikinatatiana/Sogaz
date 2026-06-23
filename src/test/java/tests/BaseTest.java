@@ -5,9 +5,7 @@ import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
 import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
-import pages.AuthPage;
-import pages.PolicyPage;
-import pages.SogazPage;
+import pages.*;
 
 import java.time.Duration;
 
@@ -16,6 +14,9 @@ public class BaseTest {
     SogazPage sogazPage;
     AuthPage authPage;
     PolicyPage policyPage;
+    AddPage addPage;
+    TravelPage travelPage;
+    AbroadPage abroadPage;
 
     @BeforeMethod
     public void setup() {
@@ -26,9 +27,12 @@ public class BaseTest {
         sogazPage = new SogazPage(driver);
         authPage = new AuthPage(driver);
         policyPage = new PolicyPage(driver);
+        addPage = new AddPage(driver);
+        travelPage = new TravelPage(driver);
+        abroadPage = new AbroadPage(driver);
     }
 
-    //*@AfterMethod
+    @AfterMethod
     public void close() {
         driver.quit();
     }

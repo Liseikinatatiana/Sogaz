@@ -11,4 +11,12 @@ public class SogazTest extends BaseTest {
         sogazPage.clickLoginButton();
         assertEquals(authPage.getTitle(), "Авторизация");
     }
+
+    @Test
+    public void CheckTravel(){
+        sogazPage.open();
+        sogazPage.clickTravelBtn();
+        assertEquals(travelPage.getTitle(), "Путешествие");
+
+    }
 }

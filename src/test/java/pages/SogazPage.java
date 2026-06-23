@@ -8,6 +8,7 @@ public class SogazPage extends BasePage {
     private final By loginButton = By.xpath("//*[text()='Войти']");
     private final By closeButton = By.xpath("//*[text()='Закрыть']");//временное всплывающее окно
     private final By appPopup = By.xpath("//*[text()='Установить приложение']");
+    private final By trevalBtn =By.xpath("//*[text()='Путешествия']");
 
     public SogazPage(WebDriver driver) {
         super(driver);
@@ -22,6 +23,10 @@ public class SogazPage extends BasePage {
     public void clickLoginButton() {
         clickCloseButton();
         driver.findElement(loginButton).click();
+    }
+
+    public void clickTravelBtn(){
+        driver.findElement(trevalBtn).click();
     }
 
     //Метод для нажатия по кнопке "Закрыть"(всплывающие окна)

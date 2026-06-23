@@ -25,4 +25,16 @@ public class AuthTest extends BaseTest {
             assertEquals(expectedTitle, authPage.getTitle());
         }
     }
+
+    @Test(dataProvider = "validLoginData",dataProviderClass = LoginDataProvider.class)
+    public void addPolicyClick(String email,String password,String expected,String title){
+        sogazPage.open();
+        sogazPage.clickLoginButton();
+        authPage.login(email, password);
+        authPage.clickLoginBtn();
+        policyPage.closeAppPopup();
+        policyPage.clickAddPolicyBtn();
+        assertEquals(addPage.getTitle(),"Поиск полиса");
+
+    }
 }
