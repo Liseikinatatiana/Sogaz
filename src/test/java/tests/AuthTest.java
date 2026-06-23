@@ -1,5 +1,6 @@
 package tests;
 
+import enums.PageTitle;
 import utils.LoginDataProvider;
 import org.testng.annotations.Test;
 import static org.testng.AssertJUnit.assertEquals;
@@ -34,7 +35,6 @@ public class AuthTest extends BaseTest {
         authPage.clickLoginBtn();
         policyPage.closeAppPopup();
         policyPage.clickAddPolicyBtn();
-        assertEquals(addPage.getTitle(),"Поиск полиса");
-
+        assertEquals(addPage.getTitle(), PageTitle.POLICY_SEARCH.getDisplayName());
     }
 }
