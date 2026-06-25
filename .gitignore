@@ -2,4 +2,7 @@
 target/
 build/
 *.iml
-*xm.l
+*xm.
+.allure/
+allure-results/
+allure-report/

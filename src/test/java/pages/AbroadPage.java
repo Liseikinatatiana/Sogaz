@@ -1,5 +1,6 @@
 package pages;
 
+import io.qameta.allure.Step;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 
@@ -14,28 +15,28 @@ public class AbroadPage extends BasePage {
     public AbroadPage(WebDriver driver) {
         super(driver);
     }
-
+    @Step("Получить заголовок страницы 'За рубеж'")
     public String getTitle() {
         return driver.findElement(title).getText();
     }
 
+    @Step("Выбрать страну {countryName}")
     public void clickCountry(String countryName) {
-        String xpath = String.format(COUNTRY_PATTERN,countryName);
+        String xpath = String.format(COUNTRY_PATTERN, countryName);
         driver.findElement(By.xpath(xpath)).click();
     }
 
+    @Step("Ввести возраст {age}")
     public void enterAge(String age) {
         driver.findElement(ageInput).sendKeys(age);
     }
 
+    @Step("Нажать кнопку 'Рассчитать'")
     public void clickCheckOutBtn() {
         driver.findElement(checkOutBtn).click();
     }
 
-    public void clickContinueBtn() {
-        driver.findElement(continueBtn).click();
-    }
-
+    @Step("Проверить, отображается ли кнопка 'Продолжить'")
     public boolean isContinueBtnDisplayed() {
         try {
             return driver.findElement(continueBtn).isDisplayed();

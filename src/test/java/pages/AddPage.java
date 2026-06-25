@@ -1,5 +1,6 @@
 package pages;
 
+import io.qameta.allure.Step;
 import org.openqa.selenium.By;
 import org.openqa.selenium.TimeoutException;
 import org.openqa.selenium.WebDriver;
@@ -11,24 +12,26 @@ public class AddPage extends BasePage {
     private final By findBtn = By.xpath("//button[@class='btn']");
     private final By policyNumber = By.id("POLICY_NUMBER");
 
-
     public AddPage(WebDriver driver) {
         super(driver);
     }
 
-    //Проверка заголовка страницы
+    @Step("Получить заголовок страницы 'Поиск полиса'")
     public String getTitle() {
         return driver.findElement(title).getText();
     }
 
+    @Step("Ввести номер полиса: {number}")
     public void enterPolicyNumber(String number) {
         driver.findElement(policyNumber).sendKeys(number);
     }
 
+    @Step("Нажать кнопку 'Найти'")
     public void clickFindBtn() {
         driver.findElement(findBtn).click();
     }
 
+    @Step("Ожидать появления результата поиска")
     public void waitForResult() {
         try {
             // Ждём появления ЛЮБОГО элемента, который может появиться после поиска
