@@ -10,10 +10,10 @@
 Включает:
 
 - ✅ UI-автотесты (Selenium WebDriver + TestNG)
-- ✅ API-тесты (REST Assured)
-- ✅ Проверки базы данных (SQL)
+-  API-тесты (REST Assured)- в разработке
+-  Проверки базы данных (SQL)- в разработке
 - ✅ Allure-отчёты (с шагами, скриншотами, видео)
-- ✅ CI/CD (GitLab CI / Jenkins — демонстрация)
+- CI/CD (GitLab CI / ci. yml -демонстрация)- в разработке
 - ✅ Page Object Model
 - ✅ DataProvider для тестовых данных
 
