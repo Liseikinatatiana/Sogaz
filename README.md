@@ -13,7 +13,7 @@
 -  API-тесты (REST Assured)- в разработке  https://github.com/Liseikinatatiana/Sogaz-API-Tests
 -  Проверки базы данных (SQL)- в разработке
 - ✅ Allure-отчёты (с шагами, скриншотами, видео)
-- CI/CD (GitLab CI / ci. yml -демонстрация)- в разработке
+- ✅ CI/CD (GitLab CI / ci. yml -демонстрация)
 - ✅ Page Object Model
 - ✅ DataProvider для тестовых данных
 
