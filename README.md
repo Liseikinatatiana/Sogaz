@@ -10,8 +10,8 @@
 Включает:
 
 - ✅ UI-автотесты (Selenium WebDriver + TestNG)
--  API-тесты (REST Assured)- в разработке  https://github.com/Liseikinatatiana/Sogaz-API-Tests
--  Проверки базы данных (SQL)- в разработке
+- ✅ API-тесты (REST Assured)- https://github.com/Liseikinatatiana/Sogaz-API-Tests
+-  Проверки базы данных (SQL)
 - ✅ Allure-отчёты (с шагами, скриншотами, видео)
 - ✅ CI/CD (GitLab CI / ci. yml -демонстрация)
 - ✅ Page Object Model
